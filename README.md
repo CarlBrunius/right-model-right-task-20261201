@@ -32,6 +32,12 @@ Project repository: https://github.com/CarlBrunius/right-model-right-task
 
 _Screenshot, GIF, or link to a demo video._
 
+### Sensitive HPC: how transfers work today, and where we are building
+
+Code goes into the secure cluster and results come out through four places, with two lifts done by hand. The cluster side is swappable: Bianca today, another NAISS sensitive-data service later. The numbered marks are the work areas the team took on during the day; the [track 3 README](https://github.com/CarlBrunius/right-model-right-task/tree/main/sensitive-hpc#how-it-works-today-and-where-we-are-building) lists them and which are still open.
+
+![The transfer protocol: local project and local wharf on the workstation; cluster wharf and cluster project on the secure cluster; code in by pack_transfer.R, a manual lift and move.sh; results out by postrun.R, a manual lift and stage_review.R; marks 1 to 5 show the work areas](figures/transfer-map.svg)
+
 ## Presentation
 
 Put your slides in [`presentation/`](presentation/) — a PDF is preferred. If the slides live online, add the link to [`presentation/README.md`](presentation/README.md).
