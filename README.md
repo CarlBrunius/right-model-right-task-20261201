@@ -56,15 +56,3 @@ uv sync                   # create .venv and install dependencies
 cp .env.example .env      # add the API key from the organizers
 uv run check_keys.py      # verify the key works
 ```
-
-### API key
-
-The organizers provide a key for [SciLifeLab Open LLM](https://openllm.scilifelab.se/), an OpenAI-compatible API. Put it in `.env`, which git ignores, so never commit it:
-
-| Variable           | What it is                                                                                           |
-| ------------------ | ---------------------------------------------------------------------------------------------------- |
-| `OPENLLM_API_KEY`  | Your Open LLM API key                                                                                |
-| `OPENLLM_BASE_URL` | Open LLM API address. Keep the default                                                               |
-| `OPENLLM_MODEL`    | Optional. The Open LLM model `check_keys.py` tests with. If empty, it uses the first available model |
-
-`check_keys.py` prints `[OK]` with the available models, or `[FAIL]` with the error.
