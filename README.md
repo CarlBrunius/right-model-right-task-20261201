@@ -11,11 +11,16 @@ The technical part is on you.
 
 _Fill out the info about your team._
 
-**Team name:** _TBD_
+**Team name:** Right Model - Right Task
 
 | Name | Affiliation | GitHub |
 |------|-------------|--------|
-|      |             |        |
+| Carl Brunius | Chalmers University of Technology | [@CarlBrunius](https://github.com/CarlBrunius) |
+| Maxime U Garcia | NGI, SciLifeLab, Stockholm University | [@maxulysse](https://github.com/maxulysse) |
+| Faruk Dube | SciLifeLab Uppsala | [@ruqse](https://github.com/ruqse) |
+| Bangzhuo Tong | Uppsala University | [@BangzhuoTongUU](https://github.com/BangzhuoTongUU) |
+| Elise Nordin | Chalmers University of Technology | [@elisenordin](https://github.com/elisenordin) |
+| Prasoon Agarwal | NBIS | [@prasoon2012](https://github.com/prasoon2012) |
 
 ## Project description
 
