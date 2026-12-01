@@ -17,7 +17,7 @@ _Fill out the info about your team._
 | Name            | Affiliation                           | GitHub                                               |
 | --------------- | ------------------------------------- | ---------------------------------------------------- |
 | Bangzhuo Tong   | Uppsala University                    | [@BangzhuoTongUU](https://github.com/BangzhuoTongUU) |
-| Carl Brunius    | Chalmers University of Technology     | [@CarlBrunius](https://github.com/CarlBrunius)       |
+| Carl Brunius    | NBIS                                  | [@CarlBrunius](https://github.com/CarlBrunius)       |
 | Elise Nordin    | Chalmers University of Technology     | [@elisenordin](https://github.com/elisenordin)       |
 | Faruk Dube      | SciLifeLab Uppsala                    | [@ruqse](https://github.com/ruqse)                   |
 | Maxime U Garcia | NGI, SciLifeLab, Stockholm University | [@maxulysse](https://github.com/maxulysse)           |
@@ -25,7 +25,9 @@ _Fill out the info about your team._
 
 ## Project description
 
-_What problem are you solving, who is it for, and how do AI agents help? (2–5 sentences)_
+> Send each task to the right model, and keep sensitive data away from the wrong one.
+
+Researchers can use Claude, which is capable but costly, or the open models SciLifeLab hosts in Sweden, which are free but slower. In health research, the data also decide which model may see a task, and today each researcher makes that call by hand. We build a router that sorts tasks by who may see them, and a distributor that hands the work to the best model. Guardrails check everything before it reaches a model. Project repository: https://github.com/CarlBrunius/right-model-right-task
 
 ## Results / demo
 
