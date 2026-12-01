@@ -34,9 +34,17 @@ _Screenshot, GIF, or link to a demo video._
 
 ### Sensitive HPC: how transfers work today, and where we are building
 
-Code goes into the secure cluster and results come out through four places, with two lifts done by hand. The cluster side is swappable: Bianca today, another NAISS sensitive-data service later. The numbered marks are the work areas the team took on during the day; the [track 3 README](https://github.com/CarlBrunius/right-model-right-task/tree/main/sensitive-hpc#how-it-works-today-and-where-we-are-building) lists them and which are still open.
+Code goes into the secure cluster and results come out through four places, with two lifts done by hand. The cluster side is swappable: Bianca today, another NAISS sensitive-data service later. The numbered marks are the work areas the team took on during the day; the [track 3 README](https://github.com/CarlBrunius/right-model-right-task/tree/main/sensitive-hpc#how-it-works-today-and-where-we-are-building) describes each in more detail.
 
 ![The transfer protocol: local project and local wharf on the workstation; cluster wharf and cluster project on the secure cluster; code in by pack_transfer.R, a manual lift and move.sh; results out by postrun.R, a manual lift and stage_review.R; marks 1 to 5 show the work areas](figures/transfer-map.svg)
+
+| Mark | Work area                                                                  | Owners                      |
+| ---- | -------------------------------------------------------------------------- | --------------------------- |
+| 1    | Installers: setup, configuration and preflight on both hosts               | Bangzhuo Tong, Elise Nordin |
+| 2    | Containers on the workstation and cluster sides, also for multi-OS support | Maxime U Garcia             |
+| 3    | Auto wharf sync, replacing both manual lifts                               | Prasoon Agarwal, Faruk Dube |
+| 4    | Command syntax: simpler commands for a better UX                           | Carl Brunius                |
+| 5    | Porting R and bash to Rust or Python                                       | open                        |
 
 ## Presentation
 
