@@ -1,6 +1,6 @@
-# scilifelab-hackathon-20261201
+# Right Model - Right Task - Safe Data
 
-Template repo for the AI Hackathon on 2026-12-01: https://www.scilifelab.se/event/hackathon-ai-agents-transforming-life-sciences-medicine-and-healthcare/
+Our project for the [SciLifeLab hackathon on AI agents in life sciences, medicine and healthcare](https://www.scilifelab.se/event/hackathon-ai-agents-transforming-life-sciences-medicine-and-healthcare/), 2026-12-01.
 
 ## Team
 
