@@ -34,7 +34,7 @@ _Screenshot, GIF, or link to a demo video._
 
 ## Presentation
 
-Slides from the project repository: [pitch](https://github.com/CarlBrunius/right-model-right-task/blob/main/slides/pitch.pptx) and [tracks](https://github.com/CarlBrunius/right-model-right-task/blob/main/slides/tracks.pptx).
+Put your slides in [`presentation/`](presentation/) — a PDF is preferred. If the slides live online, add the link to [`presentation/README.md`](presentation/README.md).
 
 ## How to run the code in this repository
 
