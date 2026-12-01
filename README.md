@@ -12,7 +12,7 @@ The technical part is on you.
 
 _Fill out the info about your team._
 
-**Team name:** Right Model - Right Task
+**Team name:** Right Model - Right Task - Safe Data
 
 | Name            | Affiliation                           | GitHub                                               |
 | --------------- | ------------------------------------- | ---------------------------------------------------- |
@@ -25,7 +25,12 @@ _Fill out the info about your team._
 
 ## Project description
 
-_What problem are you solving, who is it for, and how do AI agents help? (2–5 sentences)_
+Health researchers must decide, task by task, whether their data may go to frontier models such as Claude, only to an open model hosted in Sweden, or to no model at all; we build AI agents that make that call and do the work safely.
+
+- **Router:** who may see this task? Sorts each task into public, blindable, unpublished or personal.
+- **Distributor:** who should do the typing? Claude plans and reviews; free open models write the code.
+- **Sensitive HPC:** personal data stay put. Code goes into the secure cluster and only results come out.
+- **Guardrails:** on every arrow into a model, an ID scan and a send gate stop personal data before they leave.
 
 ## Results / demo
 
