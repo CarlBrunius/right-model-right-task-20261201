@@ -4,7 +4,7 @@ Template repo for the AI Hackathon on 2026-12-01: https://www.scilifelab.se/even
 
 ## Team
 
-**Team name:** Right Model - Right Task
+**Team name:** Right Model - Right Task - Safe Data
 
 | Name            | Affiliation                           | GitHub                                               |
 | --------------- | ------------------------------------- | ---------------------------------------------------- |
@@ -19,7 +19,14 @@ Template repo for the AI Hackathon on 2026-12-01: https://www.scilifelab.se/even
 
 > Send each task to the right model, and keep sensitive data away from the wrong one.
 
-Researchers can use Claude, which is capable but costly, or the open models SciLifeLab hosts in Sweden, which are free but slower. In health research, the data also decide which model may see a task, and today each researcher makes that call by hand. We build a router that sorts tasks by who may see them, and a distributor that hands the work to the best model. Guardrails check everything before it reaches a model. Project repository: https://github.com/CarlBrunius/right-model-right-task
+Health researchers must decide, task by task, whether their data may go to frontier models such as Claude, only to an open model hosted in Sweden, or to no model at all; we build AI agents that make that call and do the work safely.
+
+- **Router:** who may see this task? Sorts each task into public, blindable, unpublished or personal.
+- **Distributor:** who should do the typing? Claude plans and reviews; free open models write the code.
+- **Sensitive HPC:** personal data stay put. Code goes into the secure cluster and only results come out.
+- **Guardrails:** on every arrow into a model, an ID scan and a send gate stop personal data before they leave.
+
+Project repository: https://github.com/CarlBrunius/right-model-right-task
 
 ## Results / demo
 
