@@ -2,15 +2,7 @@
 
 Template repo for the AI Hackathon on 2026-12-01: https://www.scilifelab.se/event/hackathon-ai-agents-transforming-life-sciences-medicine-and-healthcare/
 
-> **Participants:** create a new repository using this one as a template (top right corner of this page: Use this template -> Create a new repository) and fill in the sections below.
-
-This is a very basic repo to help you get started. Feel free to change anything about it, but please follow the structure for presentation and the project description in this README file.
-
-The technical part is on you.
-
 ## Team
-
-_Fill out the info about your team._
 
 **Team name:** Right Model - Right Task
 
