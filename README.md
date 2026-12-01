@@ -1,4 +1,5 @@
 # scilifelab-hackathon-20261201
+
 Template repo for the AI Hackathon on 2026-12-01: https://www.scilifelab.se/event/hackathon-ai-agents-transforming-life-sciences-medicine-and-healthcare/
 
 > **Participants:** create a new repository using this one as a template (top right corner of this page: Use this template -> Create a new repository) and fill in the sections below.
@@ -13,14 +14,14 @@ _Fill out the info about your team._
 
 **Team name:** Right Model - Right Task
 
-| Name | Affiliation | GitHub |
-|------|-------------|--------|
-| Carl Brunius | Chalmers University of Technology | [@CarlBrunius](https://github.com/CarlBrunius) |
-| Maxime U Garcia | NGI, SciLifeLab, Stockholm University | [@maxulysse](https://github.com/maxulysse) |
-| Faruk Dube | SciLifeLab Uppsala | [@ruqse](https://github.com/ruqse) |
-| Bangzhuo Tong | Uppsala University | [@BangzhuoTongUU](https://github.com/BangzhuoTongUU) |
-| Elise Nordin | Chalmers University of Technology | [@elisenordin](https://github.com/elisenordin) |
-| Prasoon Agarwal | NBIS | [@prasoon2012](https://github.com/prasoon2012) |
+| Name            | Affiliation                           | GitHub                                               |
+| --------------- | ------------------------------------- | ---------------------------------------------------- |
+| Carl Brunius    | Chalmers University of Technology     | [@CarlBrunius](https://github.com/CarlBrunius)       |
+| Maxime U Garcia | NGI, SciLifeLab, Stockholm University | [@maxulysse](https://github.com/maxulysse)           |
+| Faruk Dube      | SciLifeLab Uppsala                    | [@ruqse](https://github.com/ruqse)                   |
+| Bangzhuo Tong   | Uppsala University                    | [@BangzhuoTongUU](https://github.com/BangzhuoTongUU) |
+| Elise Nordin    | Chalmers University of Technology     | [@elisenordin](https://github.com/elisenordin)       |
+| Prasoon Agarwal | NBIS                                  | [@prasoon2012](https://github.com/prasoon2012)       |
 
 ## Project description
 
@@ -47,10 +48,10 @@ uv run check_keys.py      # verify the key works
 
 The organizers provide a key for [SciLifeLab Open LLM](https://openllm.scilifelab.se/), an OpenAI-compatible API. Put it in `.env`, which git ignores, so never commit it:
 
-| Variable | What it is |
-|----------|------------|
-| `OPENLLM_API_KEY` | Your Open LLM API key |
-| `OPENLLM_BASE_URL` | Open LLM API address. Keep the default |
-| `OPENLLM_MODEL` | Optional. The Open LLM model `check_keys.py` tests with. If empty, it uses the first available model |
+| Variable           | What it is                                                                                           |
+| ------------------ | ---------------------------------------------------------------------------------------------------- |
+| `OPENLLM_API_KEY`  | Your Open LLM API key                                                                                |
+| `OPENLLM_BASE_URL` | Open LLM API address. Keep the default                                                               |
+| `OPENLLM_MODEL`    | Optional. The Open LLM model `check_keys.py` tests with. If empty, it uses the first available model |
 
 `check_keys.py` prints `[OK]` with the available models, or `[FAIL]` with the error.
