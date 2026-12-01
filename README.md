@@ -1,6 +1,6 @@
-# scilifelab-hackathon-20261201
+# Right Model - Right Task - Safe Data
 
-Template repo for the AI Hackathon on 2026-12-01: https://www.scilifelab.se/event/hackathon-ai-agents-transforming-life-sciences-medicine-and-healthcare/
+Our project for the [SciLifeLab hackathon on AI agents in life sciences, medicine and healthcare](https://www.scilifelab.se/event/hackathon-ai-agents-transforming-life-sciences-medicine-and-healthcare/), 2026-12-01.
 
 ## Team
 
@@ -34,7 +34,7 @@ _Screenshot, GIF, or link to a demo video._
 
 ## Presentation
 
-Put your slides in [`presentation/`](presentation/) — a PDF is preferred. If the slides live online, add the link to [`presentation/README.md`](presentation/README.md).
+Slides from the project repository: [pitch](https://github.com/CarlBrunius/right-model-right-task/blob/main/slides/pitch.pptx) and [tracks](https://github.com/CarlBrunius/right-model-right-task/blob/main/slides/tracks.pptx).
 
 ## How to run the code in this repository
 
